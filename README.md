@@ -56,8 +56,10 @@ Building a real estate app requires robust data. Here are the best APIs for retr
 * [Mashvisor API](https://www.mashvisor.com/api) - Deep analytics specifically tailored for short-term rentals (Airbnb/VRBO) vs traditional long-term rentals.
 * [HouseCanary](https://www.housecanary.com/) - Advanced AVMs and predictive analytics for institutional investors.
 * [Superhighway](https://superhighway.walls.sh/guides/proptech-research-agent) - Live web search API for building Python agents that research PropTech markets, CRE platform landscapes (Yardi/MRI/RealPage/AppFolio), smart building tech, and real estate fintech. Pay-per-call with USDC via x402 — no signup required.
-* [DC Hub](https://dchub.cloud) - The live data layer for data-center site selection. Its Data Center Power Index (DCPI) is a daily score of where data centers can get grid power, across 300+ markets. REST API plus a remote MCP server (`https://dchub.cloud/mcp`) for AI agents; free tier available.
+* [DC Hub](https://dchub.cloud) - Orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI), a daily score of where data centers can get grid power across 300+ markets. REST API plus a remote MCP server (`https://dchub.cloud/mcp`) for AI agents; DCHUB_API_KEY is optional.
 * [LLCDrop](https://llcdrop.com) - Florida business filings and owner lookup, including Florida Department of Revenue property records; free search, with a paid API and MCP server.
+* [Listingrail](https://listingrail.com) - Live sale and rental listings from 22 portals in the US, UK, Europe and the UAE in one JSON schema, with a free key for 250 listings a month.
+* [BatchData](https://batchdata.io) - API-first U.S. real estate data platform: property search and lookup, skip tracing, valuations, address verification and a hosted MCP server for AI agents. Coverage spans 169 million+ U.S. parcels.
 
 * [Zornade MCP](https://mcp.zornade.com) - Italian cadastral, geospatial and real-estate data (geocoding, parcel profiles, risk, solar, valuations) as MCP tools for AI assistants. Free API key, open source (MIT).
 
@@ -70,6 +72,8 @@ For data scientists looking to train machine learning models or analyze macro-ec
 * [Zillow Research Data](https://www.zillow.com/research/data/) - Free, publicly available CSV datasets on housing metrics, inventory, Days on Market (DOM), and the Zillow Home Value Index (ZHVI).
 * [Redfin Data Center](https://www.redfin.com/news/data-center/) - Incredible macro-level housing market data tracking migration patterns and bidding war rates.
 * [Real Estate Syndication Software Pricing Dataset](https://creassets.com/resources/syndication-software-pricing) - Dated, open (CC BY 4.0) table of published prices for syndication and investor-portal platforms, with a CSV download. Maintained by CRE Assets, the maker of one of the products listed.
+* [US Real Estate Listing Photo Data](https://www.october-ai.com/data) - Open (CC BY 4.0) datasets from published price lists and rulebooks: real estate photography prices from 154 photographers in 24 US metros, real estate video and vacation rental photography prices, virtual staging prices, photo rules at 22 MLSs and photo requirements of 11 listing platforms. CSV/JSON on [GitHub](https://github.com/October-ai-jpg/listing-photo-data) with a DOI archive on Zenodo. Maintained by October, a listing photo app.
+* [Landlord Software Cost Study](https://landlordbench.com/data/landlord-software-cost) - Dated, open (CC BY 4.0) monthly table of what 57 property management tools cost at 25 rental units, read from each vendor's pricing page, with tenant-paid fees named. Maintained by Landlord Bench.
 
 ### 🏢 Property Management Software (PMS)
 
@@ -97,6 +101,7 @@ For data scientists looking to train machine learning models or analyze macro-ec
 * [Engawa MCP](https://engawahomes.com/mcp) - Remote MCP server that lets AI assistants search and compare Japan property listings (akiya, kominka, land, new-builds) in English and estimate closing costs; requires an API key.
 * [RoomLab.app](https://roomlab.app) - AI virtual staging, decluttering and restyling for listing photos, plus walkthrough and house-tour videos made from still photos.
 * [ArchitecturesAI](https://architecturesai.com/) - AI architectural rendering and virtual staging that turns sketches, floor plans or property photos into photoreal renders for listings; freemium.
+* [October](https://www.october-ai.com) - iPhone app that guides a walk through each room (where to stand, phone kept level, the app takes the shots) and returns finished listing photos and a walkthrough video, usually within a few hours. From $49 per place; first place free.
 
 ### 📰 PropTech News & Newsletters
 Stay up to date with the engineering and business side of real estate technology.
