@@ -56,12 +56,16 @@ Building a real estate app requires robust data. Here are the best APIs for retr
 * [Mashvisor API](https://www.mashvisor.com/api) - Deep analytics specifically tailored for short-term rentals (Airbnb/VRBO) vs traditional long-term rentals.
 * [HouseCanary](https://www.housecanary.com/) - Advanced AVMs and predictive analytics for institutional investors.
 * [Superhighway](https://superhighway.walls.sh/guides/proptech-research-agent) - Live web search API for building Python agents that research PropTech markets, CRE platform landscapes (Yardi/MRI/RealPage/AppFolio), smart building tech, and real estate fintech. Pay-per-call with USDC via x402 — no signup required.
-* [DC Hub](https://dchub.cloud) - The live data layer for data-center site selection. Its Data Center Power Index (DCPI) is a daily score of where data centers can get grid power, across 300+ markets. REST API plus a remote MCP server (`https://dchub.cloud/mcp`) for AI agents; free tier available.
+* [DC Hub](https://dchub.cloud) - Orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI), a daily score of where data centers can get grid power across 300+ markets. REST API plus a remote MCP server (`https://dchub.cloud/mcp`) for AI agents; DCHUB_API_KEY is optional.
 * [LLCDrop](https://llcdrop.com) - Florida business filings and owner lookup, including Florida Department of Revenue property records; free search, with a paid API and MCP server.
+* [Listingrail](https://listingrail.com) - Live sale and rental listings from 22 portals in the US, UK, Europe and the UAE in one JSON schema, with a free key for 250 listings a month.
+* [BatchData](https://batchdata.io) - API-first U.S. real estate data platform: property search and lookup, skip tracing, valuations, address verification and a hosted MCP server for AI agents. Coverage spans 169 million+ U.S. parcels.
 
 * [Zornade MCP](https://mcp.zornade.com) - Italian cadastral, geospatial and real-estate data (geocoding, parcel profiles, risk, solar, valuations) as MCP tools for AI assistants. Free API key, open source (MIT).
 
 ### 📊 Open Datasets & Research
+* [Matsumoto Historical Property-Price Aggregates (Find Japan Homes)](https://findjapanhomes.com/market/matsumoto-property-prices) - English methodology and downloadable 2025 city-level price-band CSVs derived from Japan MLIT transaction-survey and REINS completed-sale data. Separate cohorts, sample counts and small-cell suppression; historical research, not current listings. Maintained by the platform operator.
+
 * [Resimanor South Korea Stress DSR Housing Finance Data](https://resimanor.com/housing-finance-dsr-data/) - Open CC BY 4.0 dataset with reproducible South Korean mortgage-limit scenarios under 2026 stress DSR rules, available in CSV/JSON with methodology and DOI archive.
 For data scientists looking to train machine learning models or analyze macro-economic housing trends.
 
@@ -70,6 +74,8 @@ For data scientists looking to train machine learning models or analyze macro-ec
 * [Zillow Research Data](https://www.zillow.com/research/data/) - Free, publicly available CSV datasets on housing metrics, inventory, Days on Market (DOM), and the Zillow Home Value Index (ZHVI).
 * [Redfin Data Center](https://www.redfin.com/news/data-center/) - Incredible macro-level housing market data tracking migration patterns and bidding war rates.
 * [Real Estate Syndication Software Pricing Dataset](https://creassets.com/resources/syndication-software-pricing) - Dated, open (CC BY 4.0) table of published prices for syndication and investor-portal platforms, with a CSV download. Maintained by CRE Assets, the maker of one of the products listed.
+* [US Real Estate Listing Photo Data](https://www.october-ai.com/data) - Open (CC BY 4.0) datasets from published price lists and rulebooks: real estate photography prices from 154 photographers in 24 US metros, real estate video and vacation rental photography prices, virtual staging prices, photo rules at 22 MLSs and photo requirements of 11 listing platforms. CSV/JSON on [GitHub](https://github.com/October-ai-jpg/listing-photo-data) with a DOI archive on Zenodo. Maintained by October, a listing photo app.
+* [Landlord Software Cost Study](https://landlordbench.com/data/landlord-software-cost) - Dated, open (CC BY 4.0) monthly table of what 57 property management tools cost at 25 rental units, read from each vendor's pricing page, with tenant-paid fees named. Maintained by Landlord Bench.
 
 ### 🏢 Property Management Software (PMS)
 
@@ -78,6 +84,7 @@ For data scientists looking to train machine learning models or analyze macro-ec
 * [AppFolio](https://www.appfolio.com/) - High-end, AI-driven property management software typically used by managers with 500+ doors.
 * [TenantCloud](https://www.tenantcloud.com/) - Excellent, affordable management software tailored for DIY landlords and small portfolios.
 * [Stessa](https://www.stessa.com/) - Specifically designed for real estate accounting and tracking the financial performance of portfolios.
+* [GoAccess](https://www.goaccess.com/visitor-management) - Visitor management for HOAs and gated communities, with resident-issued guest passes, gatehouse check-in, and access reporting for community managers.
 
 ### 📈 Investment & Deal Analysis Software
 * [AssetCalcs.com](https://assetcalcs.com) - The fastest, zero-JS web suite for calculating Cap Rates, DSCR, BRRRR, and more.
@@ -85,6 +92,7 @@ For data scientists looking to train machine learning models or analyze macro-ec
 * [BiggerPockets Calculators](https://www.biggerpockets.com/investment-calculators) - The legacy standard for deal analysis, though gated behind a Pro paywall after 5 uses.
 * [Altyst](https://altyst.ai/) - Institutional-grade commercial real estate underwriting in the browser. Paste an address or a listing link, or upload an offering memorandum, rent roll or T-12, and it returns a full editable model (cash flows, IRR, equity multiple, DSCR, waterfall, sensitivity tables) for multifamily, hotel, office, retail, industrial, self-storage, medical office, mixed-use, land and ground-up development, with Excel, IC memo and lender package exports.
 * [CRE Assets](https://creassets.com/) - Software for commercial real estate sponsors: underwriting, investor CRM, e-signature subscriptions, branded investor portal, waterfall distributions and deal-level books on one record. Free Start plan; $299/month flat when you collect investor money. (Disclosure: added by its maker.)
+* [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) - Free browser calculator for UK limited companies to estimate net proceeds, total borrowing costs, and any repayment gap for investment or commercial property bridging finance. (Disclosure: added by its maker.)
 
 ### 🛠️ Open Source Real Estate Tools
 * [OpenStreetMap (OSM)](https://www.openstreetmap.org/) - Vital open-source mapping data for building real estate geographic information systems (GIS).
@@ -97,6 +105,8 @@ For data scientists looking to train machine learning models or analyze macro-ec
 * [Engawa MCP](https://engawahomes.com/mcp) - Remote MCP server that lets AI assistants search and compare Japan property listings (akiya, kominka, land, new-builds) in English and estimate closing costs; requires an API key.
 * [RoomLab.app](https://roomlab.app) - AI virtual staging, decluttering and restyling for listing photos, plus walkthrough and house-tour videos made from still photos.
 * [Owner Statement Agent](https://github.com/Sokage-AI/owner-statement-agent) - Free, open-source skill that drafts plain-language owner updates from property management month-end exports and stops when totals do not tie out.
+* [ArchitecturesAI](https://architecturesai.com/) - AI architectural rendering and virtual staging that turns sketches, floor plans or property photos into photoreal renders for listings; freemium.
+* [October](https://www.october-ai.com) - iPhone app that guides a walk through each room (where to stand, phone kept level, the app takes the shots) and returns finished listing photos and a walkthrough video, usually within a few hours. From $49 per place; first place free.
 
 ### 📰 PropTech News & Newsletters
 Stay up to date with the engineering and business side of real estate technology.
