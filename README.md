@@ -107,6 +107,7 @@ For data scientists looking to train machine learning models or analyze macro-ec
 * [Owner Statement Agent](https://github.com/Sokage-AI/owner-statement-agent) - Free, open-source skill that drafts plain-language owner updates from property management month-end exports and stops when totals do not tie out.
 * [ArchitecturesAI](https://architecturesai.com/) - AI architectural rendering and virtual staging that turns sketches, floor plans or property photos into photoreal renders for listings; freemium.
 * [October](https://www.october-ai.com) - iPhone app that guides a walk through each room (where to stand, phone kept level, the app takes the shots) and returns finished listing photos and a walkthrough video, usually within a few hours. From $49 per place; first place free.
+* [RentalsProof Deposit Vault](https://rentalsproof.com/services/deposit-vault) - Renters can compare move-in and move-out photos with an AI review that cites the selected records and flags missing evidence for a deposit charge. Available in English and Spanish for US$38 per year.
 
 ### 📰 PropTech News & Newsletters
 Stay up to date with the engineering and business side of real estate technology.
