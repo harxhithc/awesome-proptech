@@ -63,6 +63,8 @@ Building a real estate app requires robust data. Here are the best APIs for retr
 
 * [Zornade MCP](https://mcp.zornade.com) - Italian cadastral, geospatial and real-estate data (geocoding, parcel profiles, risk, solar, valuations) as MCP tools for AI assistants. Free API key, open source (MIT).
 
+* [PolandRent API](https://polandrent.com/api) - Keyless CC BY 4.0 JSON asking-rent aggregates for Polish cities and districts by room count, with dated median PLN, dispersion and sample sizes. Asking prices do not establish signed rents, all-in fees or availability. Maintained by the independent publisher.
+
 ### 📊 Open Datasets & Research
 * [Matsumoto Historical Property-Price Aggregates (Find Japan Homes)](https://findjapanhomes.com/market/matsumoto-property-prices) - English methodology and downloadable 2025 city-level price-band CSVs derived from Japan MLIT transaction-survey and REINS completed-sale data. Separate cohorts, sample counts and small-cell suppression; historical research, not current listings. Maintained by the platform operator.
 
