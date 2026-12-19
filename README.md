@@ -62,6 +62,7 @@ Building a real estate app requires robust data. Here are the best APIs for retr
 * [BatchData](https://batchdata.io) - API-first U.S. real estate data platform: property search and lookup, skip tracing, valuations, address verification and a hosted MCP server for AI agents. Coverage spans 169 million+ U.S. parcels.
 
 * [Zornade MCP](https://mcp.zornade.com) - Italian cadastral, geospatial and real-estate data (geocoding, parcel profiles, risk, solar, valuations) as MCP tools for AI assistants. Free API key, open source (MIT).
+* [PropBrief](https://propbrief.nz) - Free New Zealand property check by address: LINZ parcel outline plus district plan overlays, flood and earthquake-land mapping and council rating values where councils publish open data (Christchurch, Wellington, Auckland), each shown with its source, date and limits. No account needed; not a LIM or valuation. (Disclosure: added by its maker.)
 
 ### 📊 Open Datasets & Research
 * [Matsumoto Historical Property-Price Aggregates (Find Japan Homes)](https://findjapanhomes.com/market/matsumoto-property-prices) - English methodology and downloadable 2025 city-level price-band CSVs derived from Japan MLIT transaction-survey and REINS completed-sale data. Separate cohorts, sample counts and small-cell suppression; historical research, not current listings. Maintained by the platform operator.
