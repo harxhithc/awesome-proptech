@@ -76,6 +76,8 @@ For data scientists looking to train machine learning models or analyze macro-ec
 * [Real Estate Syndication Software Pricing Dataset](https://creassets.com/resources/syndication-software-pricing) - Dated, open (CC BY 4.0) table of published prices for syndication and investor-portal platforms, with a CSV download. Maintained by CRE Assets, the maker of one of the products listed.
 * [US Real Estate Listing Photo Data](https://www.october-ai.com/data) - Open (CC BY 4.0) datasets from published price lists and rulebooks: real estate photography prices from 154 photographers in 24 US metros, real estate video and vacation rental photography prices, virtual staging prices, photo rules at 22 MLSs and photo requirements of 11 listing platforms. CSV/JSON on [GitHub](https://github.com/October-ai-jpg/listing-photo-data) with a DOI archive on Zenodo. Maintained by October, a listing photo app.
 * [Landlord Software Cost Study](https://landlordbench.com/data/landlord-software-cost) - Dated, open (CC BY 4.0) monthly table of what 57 property management tools cost at 25 rental units, read from each vendor's pricing page, with tenant-paid fees named. Maintained by Landlord Bench.
+* [U.S. Municipal Code Violations and Abatement Windows](https://www.openml.org/d/48778) - Property code violation categories and correction deadlines in New York City and Philadelphia (MuniAlert, CC0 1.0).
+* [U.S. Tax Deed and Lien Redemption Rules](https://www.openml.org/d/48777) - Tax sale rules and redemption periods for selected U.S. states (DeedLots, CC0 1.0).
 
 ### 🏢 Property Management Software (PMS)
 
@@ -98,6 +100,7 @@ For data scientists looking to train machine learning models or analyze macro-ec
 * [OpenStreetMap (OSM)](https://www.openstreetmap.org/) - Vital open-source mapping data for building real estate geographic information systems (GIS).
 * [Leaflet.js](https://leafletjs.com/) - The leading open-source JavaScript library for mobile-friendly interactive property maps.
 * [Zornade Studio](https://github.com/zornade/zornade-studio) - AGPL-3.0 no-code map editor built on MapLibre GL JS, used to publish the parcel-level risk and price maps behind [Zornade](https://app.zornade.com)'s Italian cadastral intelligence platform.
+* [Tax Deed ROI Calculator](https://github.com/blureshot/tax-deed-roi-calc) - Estimates a maximum bid for a tax deed auction.
 
 ### AI Tools
 * [Agent Skills Work](https://agentskills.work/) - Professional no-code AI tools for real estate teams and business owners.
