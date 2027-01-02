@@ -48,6 +48,7 @@ To see the programmatic SEO and math engines in action, explore the specific cal
 Building a real estate app requires robust data. Here are the best APIs for retrieving property data, valuations (AVMs), and rental estimates.
 
 * [RentCast API](https://www.rentcast.io/api) - Excellent, developer-friendly API for retrieving real-time rent estimates, property records, and active listings across the US.
+- [NWCA Property Comparable Sales](https://api.nwc-advisory.com/docs) - Recorded sales and area statistics for ten supported US jurisdictions, including NYC, Cook County, Miami-Dade and Connecticut. Self-serve through RapidAPI with a subscription and API key; free evaluation tier available. Historical transactions, not live MLS listings or nationwide coverage.
 * [RealtyMole API](https://www.realtymole.com/api) - Powerful property data API available via RapidAPI. Includes Automated Valuation Models (AVMs), comps, and deep property details.
 * [Zillow API](https://www.zillow.com/howto/api/APIOverview.htm) - The industry standard (though highly restricted) API for retrieving the famous "Zestimate" and deep property details.
 * [Attom Data Solutions](https://www.attomdata.com/) - Premium, enterprise-grade property data, tax data, foreclosures, and highly accurate neighborhood boundaries.
